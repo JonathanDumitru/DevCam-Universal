@@ -1,0 +1,45 @@
+# DevCam Default Configuration
+#
+# This file shows all available configuration options with their default values.
+# Copy this to your config directory and modify as needed.
+#
+# Config locations:
+# - Windows: %APPDATA%\DevCam\config.toml
+# - Linux: ~/.config/devcam/config.toml
+
+# Directory where clips are saved
+# Default: ~/Videos/DevCam (or %USERPROFILE%\Videos\DevCam on Windows)
+# clips_directory = "/path/to/clips"
+
+# Recording quality preset
+# Options: "low", "medium", "high", "ultra"
+# - low: 1080p scaled, 2Mbps, fast encoding (good for older hardware)
+# - medium: 1080p scaled, 5Mbps, balanced (default)
+# - high: native resolution, 10Mbps, quality focused
+# - ultra: native resolution, 20Mbps, maximum quality
+quality = "medium"
+
+# Which display to record (0 = primary)
+display_index = 0
+
+# Start DevCam automatically when you log in
+launch_at_login = false
+
+# Show system notifications when clips are saved
+notifications_enabled = true
+
+# Pause recording when battery drops below 20%
+pause_on_low_battery = true
+
+# Number of 60-second segments to keep in the buffer
+# Default: 15 (= 15 minutes of recording)
+# Range: 5-30
+max_segments = 15
+
+# Target frame rate
+# Default: 60
+target_fps = 60
+
+# Duration of each segment in seconds
+# Default: 60
+segment_duration_secs = 60
